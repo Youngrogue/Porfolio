@@ -1,0 +1,19 @@
+# Allowlist: ignore everything, then re-include only the deployed site files.
+/*
+!/logos/
+!/media/
+!/index.html
+!/delphi-card.png
+!/social-card.png
+!/favicon.svg
+!/robots.txt
+!/sitemap.xml
+!/CNAME
+!/.gitignore
+!/README.md
+!/about.html
+!/experience.html
+!/skills.html
+!/projects.html
+!/styles.css
+!/main.js
